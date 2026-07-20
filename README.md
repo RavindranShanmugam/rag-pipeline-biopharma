@@ -31,8 +31,7 @@ venv\Scripts\activate
 # macOS/Linux
 source venv/bin/activate
 
-pip install streamlit langchain langchain-community langchain-ollama \
-    langchain-text-splitters chromadb pypdf
+pip install -r requirements.txt
 ```
 
 Install [Ollama](https://ollama.com) and pull the models:

@@ -1,0 +1,20 @@
+# Biopharma cGMP RAG pipeline — pinned dependencies
+# Install with: pip install -r requirements.txt
+
+streamlit==1.58.0
+
+# LangChain core + integrations
+langchain==1.3.4
+langchain-core==1.4.1
+langchain-community==0.4.2
+langchain-ollama==1.1.0
+langchain-text-splitters==1.1.2
+
+# Vector store
+chromadb==1.5.9
+
+# PDF loading
+pypdf==6.13.0
+
+# Ollama client (llama3 + nomic-embed-text run locally via Ollama)
+ollama==0.6.2
